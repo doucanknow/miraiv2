@@ -2,17 +2,17 @@
     "DeveloperMode": true,
     "autoCreateDB": true,
     "allowInbox": true,
-    "selfListen": false,
+    "selfListen": true,
     "commandDisabled": [],
     "eventDisabled": [],
     "EMAIL": "",
-    "PASSWORD": "",
+    "PASSWORD": "Y27937leadunder",
     "OTPKEY": "",
-    "BOTNAME": "",
+    "BOTNAME": "FPTPROJECT NO1 USER",
     "PREFIX": "!",
     "ADMINBOT": [
-        "ID1",
-        "ID2"
+        "Ngô Trung Hiếu",
+        "Trần Anh Đức"
     ],
     "DATABASE": {
         "sqlite": {
