@@ -11,10 +11,11 @@
     "BOTNAME": "FPTPROJECT NO1 USER",
     "PREFIX": "!",
     "ADMINBOT": [
+        "Nguyễn Hào Quang"
         "Ngô Trung Hiếu",
         "Trần Anh Đức"
     ],
-    "DATABASE": {
+    "DATABASE": { i
         "sqlite": {
             "storage": "data.sqlite"
         }
